@@ -1,0 +1,12 @@
+{
+  "queue_dir": "/path/to/coms-relay/queue",
+  "results_dir": "/path/to/coms-relay/results",
+  "allowed_senders": ["<your-coms-holder>"],
+  "relay_holder": "coms-relay",
+  "model": "<explicit-model-id>",
+  "poll_seconds": 15,
+  "coms_cli": ["/path/to/bin/coms"],
+  "coms_session_id": "coms-relay-sidecar",
+  "filter_sha256": "<sha256 of filter.py>",
+  "transcript_path_template": "~/.gemini/antigravity/brain/{conversation_id}/.system_generated/logs/transcript_full.jsonl"
+}

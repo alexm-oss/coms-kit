@@ -1,0 +1,10 @@
+{
+  "display_name": "COMS relay",
+  "description": "Runs owner-approved coms jobs as visible conversations and sends one DONE card per answer.",
+  "command": "python3",
+  "args": ["relay.py"],
+  "restart_policy": "on-failure",
+  "env": {
+    "COMS_RELAY_CONFIG": "/path/to/coms-relay/config.json"
+  }
+}
